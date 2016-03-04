@@ -1,0 +1,1 @@
+It could be very helpful to be aware of the high level architecture of Raspkate, especially you want to do some configuration and customization on Raspkate. If you are not interested in this, feel free to skip this chapter and go to the next one.
